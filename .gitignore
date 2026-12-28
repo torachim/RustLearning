@@ -1,0 +1,9 @@
+# Rust: Build-Ausgabe
+target/
+
+# macOS
+.DS_Store
+._*
+
+# Zugangsdaten (ab Projekt 4 wichtig)
+.env
